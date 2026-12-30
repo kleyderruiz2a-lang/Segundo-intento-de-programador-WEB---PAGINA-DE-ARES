@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La página oficial de Ares </title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6fb;
+      color: #1f2937;
+      display: flex;
+      justify-content: center;
+      padding: 40px 16px;
+      margin: 0;
+    }
+    .tarjeta {
+      background: white;
+      max-width: 420px;
+      width: 100%;
+      padding: 24px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    button {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <div class="tarjeta">
+    <h1>Ares, jefe de soporte</h1>
+    <p>Integrante oficial del equipo de programación de Kleyder.</p>
+    <p>Premios ganados hoy: <strong id="contador">0</strong></p>
+    <p>DATOS</p>
+    <p>RAZA: American Bully Classic</p>
+    <p>Apariencia: Blanco con manchas grises, musculoso, ojos azules eh imponente</p>
+    <p>Características: Leal, jugueton, inteligente eh imponente</p>
+    <p>Comida favorita: Fideos con carne</p>
+    <p>Edad: 2 años, creo</p>
+    <p>Trucos que sabe: Sentarse, acostarse, dar la pata, Saltar, pararse en dos patas, buscar atravez del olfato</p>
+    <p>Hobbys: Dormir, jugar, morder zapatos o juguetes</p>
+    <p>Mayor travesura: Comerse los zapatos de mi hermana, ademas de su plancha de cabello</p>
+    <p>Juego favorito: Atrapadas *Humano corre, Ares persigue*</p>
+    <p>Mayormente le es fiel a: Kleyder y el bebe de la familia</p>
+    <p>Relaciones sexuales: Con mi pierna normalmente</p>
+    <p>El mejor recuerdo que tengo con el: Ahora mismo, el viendo como creo esta pagina en plena madrugada</p>
+
+
+
+    <button id="boton-premio">Darle un premio a Ares</button>
+  </div>
+
+  <script>
+    let premios = 0;
+    const contador = document.getElementById("contador");
+    const boton = document.getElementById("boton-premio");
+
+    boton.addEventListener("click", () => {
+      premios = premios + 1;
+      contador.textContent = premios;
+    });
+  </script>
+</body>
+</html>
